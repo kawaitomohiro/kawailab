@@ -10,15 +10,16 @@ p{margin:0 0 22px;font-size:17px;line-height:1.9}
 .go:hover,.go:focus-visible{background:#3a3a40}
 .alt{margin:26px 0 0;padding-top:20px;border-top:1px solid #d9d9de}.alt b{display:block;font-size:15px;margin-bottom:10px}
 .alt a{display:inline-flex;align-items:center;min-height:46px;margin:0 10px 10px 0;padding:0 18px;border-radius:999px;border:2px solid #1d1d1f;color:#1d1d1f;font-size:15px;font-weight:700;text-decoration:none}
+.mv{font-size:15px;margin:-8px 0 18px}.mv button{font:inherit;font-weight:700;min-height:44px;padding:0 18px;margin-left:8px;border:2px solid #1d1d1f;border-radius:999px;background:#fff;cursor:pointer}
 .sm{font-size:14px;margin:12px 0 0;line-height:1.8}
 @media(max-width:560px){main{padding:30px 22px 24px}main::before{left:22px}p{font-size:16px}.alt a{width:100%;justify-content:center;margin-right:0}}
 </style></head><body><main>
 <h1><span>KawaiLabは</span><span>「KawaiLab じてん」に</span><span>なりました</span></h1>
-<p>アプリは、これからじてんで配ります。学年・教科・場面から、使いたいアプリをさがせます。3秒たつと、自動で移ります。</p>
+<p>じてんは、先生とご家庭のためのアプリの一覧です。学年・教科・場面や、アプリの名前でさがせます。</p><p class="mv" id="mv">8秒たつと、自動でじてんに移ります。<button type="button" id="st">止める</button></p>
 <a class="go" id="go" target="_top">KawaiLab じてんを開く</a>
-<div class="alt"><b>うまく開かないときは、こちらから</b><a id="a1" target="_top">Google版を開く</a><a id="a2" target="_top">Cloudflare版を開く</a></div>
+<div class="alt"><b>うまく開かないときは、こちらから</b><a id="a1" target="_top">Google版を開く</a><a id="a2" target="_top">Web版（予備）を開く</a></div>
 <p class="sm">これまでに配ったアプリのリンクは、そのまま使えます。質問・ご要望は、Xの @rohimotoiwaka のDMでお受けしています。</p>
 </main><script>
 (function(){var H='https:'+'/'+'/';function s(i,u){document.getElementById(i).href=H+u}
-s('go','kawaitomohiro.github.io/kawailab-jiten/');s('a1','script.google.com/macros/s/AKfycbzto2kD78hW6Xg_Pi_66nAt3WMICbt9IniOQ4D5B3-fBarTFu19eDokxHlCCjlT0znr/exec');s('a2','kawailab-jiten.kawaitomohiroo.workers.dev/');if(!window.__noMove)setTimeout(function(){location.replace(document.getElementById('go').href)},3000);})();
+s('go','kawaitomohiro.github.io/kawailab-jiten/');s('a1','script.google.com/macros/s/AKfycbzto2kD78hW6Xg_Pi_66nAt3WMICbt9IniOQ4D5B3-fBarTFu19eDokxHlCCjlT0znr/exec');s('a2','kawailab-jiten.kawaitomohiroo.workers.dev/');var t=window.__noMove?0:setTimeout(function(){location.href=document.getElementById('go').href},8000);document.getElementById('st').onclick=function(){clearTimeout(t);document.getElementById('mv').textContent='自動で移るのを止めました。'};})();
 </script></body></html>
